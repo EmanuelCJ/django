@@ -1,0 +1,5 @@
+#creamos la app
+django-admin startproject "doctor app" .
+
+#para crear las sub-app
+python manager.py startapp "nombre"
